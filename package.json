@@ -1,0 +1,16 @@
+{
+  "name": "momo-ledger-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/cli.js",
+    "list": "node src/cli.js list",
+    "summary": "node src/cli.js summary"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
