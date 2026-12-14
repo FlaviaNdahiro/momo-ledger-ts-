@@ -1,5 +1,4 @@
-
-export function formatMoney(amount) {
+﻿export function formatMoney(amount: number): string {
   return new Intl.NumberFormat("en-RW", {
     style: "currency",
     currency: "RWF",
@@ -7,7 +6,7 @@ export function formatMoney(amount) {
   }).format(amount);
 }
 
-export function formatDate(date) {
+export function formatDate(date: string): string {
   return new Date(date).toLocaleDateString("en-RW", {
     year: "numeric",
     month: "short",
@@ -15,7 +14,7 @@ export function formatDate(date) {
   });
 }
 
-export function formatDateTime(date) {
+export function formatDateTime(date: string): string {
   return new Date(date).toLocaleString("en-RW", {
     year: "numeric",
     month: "short",
